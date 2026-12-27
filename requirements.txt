@@ -1,0 +1,7 @@
+h5py==3.16.0
+hdf5plugin==7.1.0
+jax==0.12.2
+jaxlib==0.12.2
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
